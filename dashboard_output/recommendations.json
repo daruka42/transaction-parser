@@ -1,0 +1,106 @@
+{
+  "quick_wins": [
+    {
+      "category": "Money Leak Fix",
+      "title": "Fix Impulse Spending",
+      "description": "Late night spending pattern detected",
+      "potential_savings": 2774347.0,
+      "difficulty": "Easy",
+      "timeframe": "1-2 weeks",
+      "action_steps": [
+        "Set spending limits on cards after 10 PM",
+        "Remove payment methods from phone/apps",
+        "Wait 24 hours before non-essential purchases",
+        "Use cash for discretionary spending"
+      ],
+      "priority": 1
+    },
+    {
+      "category": "Money Leak Fix",
+      "title": "Fix Fee Accumulation",
+      "description": "High banking and service fees detected",
+      "potential_savings": 1858709.9999999998,
+      "difficulty": "Easy",
+      "timeframe": "1-2 weeks",
+      "action_steps": [
+        "Switch to a bank with lower fees",
+        "Use bank's own ATMs to avoid fees",
+        "Maintain minimum balance to waive fees",
+        "Negotiate fee waivers with your bank",
+        "Use digital payments instead of cash withdrawals"
+      ],
+      "priority": 1
+    },
+    {
+      "category": "Subscription Audit",
+      "title": "Audit All Subscriptions",
+      "description": "Subscription spending: 394,910 HUF",
+      "potential_savings": 197455.0,
+      "difficulty": "Easy",
+      "timeframe": "1 week",
+      "action_steps": [
+        "List all active subscriptions",
+        "Cancel unused subscriptions immediately",
+        "Downgrade premium plans if not fully utilized",
+        "Share family plans with relatives",
+        "Use free alternatives where possible",
+        "Set calendar reminders for annual renewals"
+      ],
+      "priority": 1
+    },
+    {
+      "category": "Money Leak Fix",
+      "title": "Fix Duplicate Charges",
+      "description": "Potential duplicate charges detected",
+      "potential_savings": 6670.0,
+      "difficulty": "Easy",
+      "timeframe": "1-2 weeks",
+      "action_steps": [
+        "Review bank statements for duplicate charges",
+        "Contact merchants to dispute duplicates",
+        "Set up transaction alerts",
+        "Check receipts against bank statements"
+      ],
+      "priority": 2
+    }
+  ],
+  "medium_term": [
+    {
+      "category": "Savings Goal",
+      "title": "Improve Savings Rate",
+      "description": "Current savings rate: 0.2%. Target: 20%",
+      "potential_savings": 1101494.0,
+      "difficulty": "Medium",
+      "timeframe": "3-6 months",
+      "action_steps": [
+        "Reduce expenses by 1,101,494 HUF monthly",
+        "Automate savings transfers on payday",
+        "Use the 50/30/20 rule (50% needs, 30% wants, 20% savings)",
+        "Track expenses daily for awareness",
+        "Find additional income sources if possible",
+        "Start with small savings goals and increase gradually"
+      ],
+      "priority": 2
+    }
+  ],
+  "long_term": [],
+  "emergency": [
+    {
+      "category": "Financial Security",
+      "title": "Build Emergency Fund",
+      "description": "Build 6-month emergency fund for financial security",
+      "potential_savings": 0.0,
+      "difficulty": "Hard",
+      "timeframe": "12-24 months",
+      "action_steps": [
+        "Target emergency fund: 33,292,164 HUF",
+        "Start with 1-month expense goal, then build up",
+        "Keep emergency fund in separate, easily accessible account",
+        "Automate small weekly transfers to emergency fund",
+        "Use windfalls (bonuses, tax refunds) for emergency fund",
+        "Don't touch emergency fund except for true emergencies"
+      ],
+      "priority": 1
+    }
+  ]
+}

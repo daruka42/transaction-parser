@@ -1,0 +1,26 @@
+{
+  "analysis_date": "2025-09-28T20:14:51.049771",
+  "file_analyzed": "transactions.csv",
+  "total_transactions": 244,
+  "date_range": "2025-07-01 to 2025-09-28",
+  "total_income": 5559000.0,
+  "total_expenses": 5548694.0,
+  "net_amount": 10306.0,
+  "savings_rate": 0.0018539305630509084,
+  "money_leaks_found": 4,
+  "total_potential_leak_savings": 4842557.0,
+  "recommendations_generated": 6,
+  "column_mapping_used": {
+    "amount": "col2",
+    "date": "col5",
+    "merchant": "col10",
+    "details": "col8",
+    "details2": "col9",
+    "type": "col1",
+    "category": "col12"
+  },
+  "confidence_scores": {
+    "amount": 1.0,
+    "date": 0.9682539682539683
+  }
+}

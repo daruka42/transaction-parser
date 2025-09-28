@@ -1,0 +1,97 @@
+[
+  {
+    "type": "Subscription Creep",
+    "description": "Increasing costs at -APPLE",
+    "amount": 60047.0,
+    "frequency": "Monthly",
+    "potential_savings": 202829.9999999999,
+    "difficulty": "Medium",
+    "action_items": [
+      "Review your plan/subscription with -APPLE",
+      "Check if you can downgrade to a cheaper plan",
+      "Look for competitor alternatives",
+      "Cancel if not essential"
+    ],
+    "evidence": {
+      "merchant": "-APPLE",
+      "growth_rate_monthly": 16902.499999999993,
+      "total_growth": 33805.0,
+      "months_tracked": 3,
+      "amounts_over_time": [
+        26242,
+        26212,
+        60047
+      ]
+    }
+  },
+  {
+    "type": "Impulse Spending",
+    "description": "Late night spending pattern detected",
+    "amount": 30826.077777777777,
+    "frequency": "180 transactions",
+    "potential_savings": 2774347.0,
+    "difficulty": "Easy",
+    "action_items": [
+      "Set spending limits on cards after 10 PM",
+      "Remove payment methods from phone/apps",
+      "Wait 24 hours before non-essential purchases",
+      "Use cash for discretionary spending"
+    ],
+    "evidence": {
+      "total_late_night_spending": 5548694.0,
+      "transaction_count": 180,
+      "avg_transaction": 30826.077777777777,
+      "time_pattern": "Late night (10 PM - 6 AM)"
+    }
+  },
+  {
+    "type": "Fee Accumulation",
+    "description": "High banking and service fees detected",
+    "amount": 885100.0,
+    "frequency": "Monthly",
+    "potential_savings": 1858709.9999999998,
+    "difficulty": "Easy",
+    "action_items": [
+      "Switch to a bank with lower fees",
+      "Use bank's own ATMs to avoid fees",
+      "Maintain minimum balance to waive fees",
+      "Negotiate fee waivers with your bank",
+      "Use digital payments instead of cash withdrawals"
+    ],
+    "evidence": {
+      "total_fees": 2655300.0,
+      "monthly_average": 885100.0,
+      "fee_transactions": 11,
+      "fee_types": {}
+    }
+  },
+  {
+    "type": "Duplicate Charges",
+    "description": "Potential duplicate charges detected",
+    "amount": 6670.0,
+    "frequency": "Occasional",
+    "potential_savings": 6670.0,
+    "difficulty": "Easy",
+    "action_items": [
+      "Review bank statements for duplicate charges",
+      "Contact merchants to dispute duplicates",
+      "Set up transaction alerts",
+      "Check receipts against bank statements"
+    ],
+    "evidence": {
+      "potential_duplicates": 1,
+      "total_amount": 6670.0,
+      "examples": [
+        {
+          "merchant": ",170EUR    0,",
+          "amount": 6670,
+          "dates": [
+            "2025-09-17T00:00:00",
+            "2025-09-17T00:00:00"
+          ],
+          "count": 2
+        }
+      ]
+    }
+  }
+]
